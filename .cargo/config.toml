@@ -1,0 +1,3 @@
+# Le PC reste utilisable pendant la compilation.
+[build]
+jobs = 2
